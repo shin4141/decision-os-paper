@@ -27,4 +27,4 @@ Bitcoin and digital assets are used only as observation cases for settlement con
 
 ## Status
 
-Published preprint, 2026-05-18, deposited `v1.0`: [DOI 20261794](https://doi.org/10.5281/zenodo.20261794). Publication does not establish peer review or empirical validation. See the [series index](../../README.md#addenda-and-value-dynamics-notes). The existing SHA256 above is preserved; identity with a fresh Zenodo download was not reverified.
+Published preprint, 2026-05-18, deposited `v1.0`: DOI `10.5281/zenodo.20261794`. Publication does not establish peer review or empirical validation. See the [series index](../../README.md#addenda-and-value-dynamics-notes). The existing SHA256 above is preserved; identity with a fresh Zenodo download was not reverified.

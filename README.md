@@ -2,9 +2,9 @@
 
 Decision-OS studies how human–AI work can remain controllable over time: how to make decisions, integrate updates, preserve usable memory, close work so it can be resumed, and decide whether another cycle or public release is justified. It proposes structures for keeping evidence, responsibility, stop conditions, and recovery paths attached to decisions.
 
-**Current orientation (2026-09-13):** this gateway covers **V4–V14**, including V10 goal rescaling, V11 reconnectable memory, V12 completion integrity, V13 loop governance, and the V14 Resource Justice research note. V14 is the newest research note listed here; it does not replace the earlier layers. Public V12 software and the evolving V13 LoopKit prototype have separate [implementation and validation paths](#public-implementations-and-evidence).
+[Paper index](#series-index) · [V8 Time-Tube](notes/v8/Decision_OS_V8_Time_Tube_Control_for_Self_Safe_AGI__EN２.pdf) · [V13 Working AI Loops](notes/v13/Decision-OS_V13_From_Human_Aspiration_to_Working_AI_Loops_EN.pdf) · [V14 Beyond Safe Stopping](notes/v14/Decision_OS_V14_Beyond_Safe_Stopping_FINAL.pdf) · [Software and evidence](#public-implementations-and-evidence)
 
-These are published research artifacts, mostly preprints or working papers, plus bounded software prototypes. **Public availability does not establish peer review, empirical validation of the whole theory, or a general performance guarantee.** No peer-review outcome was verified in this audit. DOI metadata was checked against Zenodo's records registered with DataCite; direct Zenodo page/download access timed out. See the [source and verification record](docs/gateway_update_2026-09-13.md) for exact limits.
+The papers are available directly in this repository. The [publication timeline](docs/research_timeline.md) records earlier editions and their DOIs. Public availability alone does not establish peer review or validate a research claim.
 
 ## Start here (Gateway)
 
@@ -14,44 +14,46 @@ You do not need to read every volume. Pick the problem closest to your work; fol
 | --- | --- | --- |
 | Memory and reconnection across AI sessions | [V11: Forget for Future](notes/v11/README.md) — compress context while keeping a path to evidence and stop conditions | [V12](notes/v12/README.md) for closure; [V13 implementation](#public-implementations-and-evidence) for selective reuse; [V6](notes/v6/README.md) for integration foundations |
 | Completion checks and restartable handoffs | [V12: Completion Integrity](notes/v12/README.md) — check what the next person or AI needs to resume | [V12 software and CI](#public-implementations-and-evidence), then [V13](notes/v13/README.md) for the next-cycle decision |
-| Whether to continue, pause, limit, or rescale | [V13 research note](notes/v13/README.md) for GO / HOLD / CAP / BLOCK; [V10](notes/v10/README.md) if the goal itself is exhausting available capacity | [LoopKit](#public-implementations-and-evidence), then V11 → V12 for memory and completion |
-| Safety and public-release judgment | [V5 Adoption Gate](notes/v5-addendum/README.md), then [V5 Revised](notes/v5/README.md) | [V9.1](notes/v9/README.md) for impact-weighted release and reuse; [V8](https://doi.org/10.5281/zenodo.19690553) for control over trajectories |
-| Burden returned to humans at handoffs | [V14: Resource Justice](notes/v14/README.md) — who must reconstruct, verify, or repair when a transfer fails? | [V11](notes/v11/README.md) → [V12](notes/v12/README.md) → [V13](notes/v13/README.md) for the adjacent layers |
-| Structural theory and research lineage | [V6: Canonical Commitment](notes/v6/README.md) → [V7 Final](notes/v7-final/README.md) → [V8](https://doi.org/10.5281/zenodo.19690553) | [V4](https://doi.org/10.5281/zenodo.17905930) for structural thinking; [chronological timeline](docs/research_timeline.md) for development history |
+| Whether to continue, pause, limit, or rescale | [V13 paper (PDF)](notes/v13/Decision-OS_V13_From_Human_Aspiration_to_Working_AI_Loops_EN.pdf) for GO / HOLD / CAP / BLOCK; [V10](notes/v10/README.md) if the goal itself is exhausting available capacity | [LoopKit](#public-implementations-and-evidence), then V11 → V12 for memory and completion |
+| Safety and public-release judgment | [V5 Adoption Gate](notes/v5-addendum/README.md), then [V5 Revised](notes/v5/README.md) | [V9.1](notes/v9/README.md) for impact-weighted release and reuse; [V8 (PDF)](notes/v8/Decision_OS_V8_Time_Tube_Control_for_Self_Safe_AGI__EN２.pdf) for control over trajectories |
+| Burden returned to humans at handoffs | [V14 Beyond Safe Stopping (PDF)](notes/v14/Decision_OS_V14_Beyond_Safe_Stopping_FINAL.pdf) — who must reconstruct, verify, or repair when a transfer fails? | [V11](notes/v11/README.md) → [V12](notes/v12/README.md) → [V13](notes/v13/README.md) for the adjacent layers |
+| Structural theory and research lineage | [V6: Canonical Commitment](notes/v6/README.md) → [V7 Final](notes/v7-final/README.md) → [V8 (PDF)](notes/v8/Decision_OS_V8_Time_Tube_Control_for_Self_Safe_AGI__EN２.pdf) | [V4 (PDF)](notes/Decision-OS_V4_Polaris-Origin.pdf) for structural thinking; [chronological timeline](docs/research_timeline.md) for development history |
 
 For a short evaluator checklist, use [START_HERE.md](START_HERE.md). The [notes directory guide](notes/README.md) routes to local manuscripts and supplements.
 
-## Series index (Zenodo)
+<a name="series-index-zenodo"></a>
 
-The **V-number identifies a research layer**; the **deposited version** identifies a publication within that layer. Titles below omit the repeated “Decision-OS” prefix. DOI links cite specific archived versions; local guides explain the available PDFs. “Published” below means a public deposit, not a claim of peer review.
+## Series index
 
-| Layer and title | What it adds | Published form / deposited version | Formal citation and local reading |
-| --- | --- | --- | --- |
-| **V4 — Polaris-Origin: An Entry OS for Seeing Structure with AI** | Divergence and convergence as an entry to structural thinking | Paper; metadata type Text; version label not supplied | [DOI 17905930](https://doi.org/10.5281/zenodo.17905930) · [English PDF](notes/Decision-OS_V4_Polaris-Origin.pdf) |
-| **V5 Revised (SiriusA2): A Zero-Knowledge Confirmation Layer for Trajectory-Aware Human–AI Decision Safety** | Confirmation, revoke paths, trajectory-aware pressure signals, and independent stop conditions | Preprint; `V5 Revised (SiriusA2)` | [DOI 19828435](https://doi.org/10.5281/zenodo.19828435) · [V5 guide and earlier editions](notes/v5/README.md) |
-| **V6 (PIC): Canonical Commitment for Non-Destructive Integration** | Conditions for order-robust integration without diluting safety at commitment | Preprint; `V4` in deposit metadata; local filename says `v2` | [DOI 19433866](https://doi.org/10.5281/zenodo.19433866) · [V6 guide](notes/v6/README.md) |
-| **V7 Final: Guardable Self-Recursive Evolution** | Structural failure boundaries for recursive updates; does not establish sufficient conditions for AGI | Preprint; `V7 Final EN v1.0` | [DOI 20422099](https://doi.org/10.5281/zenodo.20422099) · [V7 Final and earlier V7](notes/v7-final/README.md) |
-| **V8: Time-Tube Control for Self-Safe AGI** | Evaluate trajectories, reversibility, drift, and dependency rather than a single output | Preprint; `v3` | [DOI 19690553](https://doi.org/10.5281/zenodo.19690553) · [English PDF](notes/v8/Decision_OS_V8_Time_Tube_Control_for_Self_Safe_AGI__EN２.pdf) |
-| **V9.1: Impact-Weighted Release — From Continuous-Pass Gates to Condition-Bound Judgment Reuse** | As-of evidence, responsibility, sustained release checks, and reuse only while stored conditions remain valid | Preprint; `v9.1` | [DOI 19935535](https://doi.org/10.5281/zenodo.19935535) · [V9/V9.1 guide](notes/v9/README.md) |
-| **V10: Recalculating Goal-Length Without Breaking the Carrier of Aspiration** | Rescale a goal before continuation destroys the capacity needed to pursue it | Full paper / preprint; `v2.0`; distinct from the earlier short Note | [DOI 20371623](https://doi.org/10.5281/zenodo.20371623) · [V10 guide](notes/v10/README.md) |
-| **V11: Forget for Future — Reconnectable Forgetting for Long-Horizon Agentic AI** | Compress memory while preserving evidence, conditions, and re-entry paths | Full paper / working paper; `v2.0`; distinct from the earlier Note | [DOI 20301056](https://doi.org/10.5281/zenodo.20301056) · [V11 guide](notes/v11/README.md) |
-| **V12: Completion Integrity** | Future-restartable closure; v2 adds completion-context contamination and a fresh evaluation requirement | Framework paper / preprint; `v2`; companion software is separate | [DOI 20370655](https://doi.org/10.5281/zenodo.20370655) · [V12 guide](notes/v12/README.md) |
-| **V13 Research Note v0.2: Post-Optimization Survival Architecture — Compound Loop Governance for AI Operations** | Decide whether the next iteration improves future conditions: GO / HOLD / CAP / BLOCK | Research Note / working paper; `v0.2`, “Canon Freeze / Prototype-Bound Draft” | [DOI 20634743](https://doi.org/10.5281/zenodo.20634743) · [V13 guide](notes/v13/README.md) |
-| **V14 Research Note: Resource Justice at the Joint Layer** | Track responsibility, temporal ownership, and human burden across transfers between contexts | Research Note / working paper; `v0.1`, timestamped draft; no full implementation architecture or benchmark | [DOI 21148211](https://doi.org/10.5281/zenodo.21148211) · [V14 guide and local PDF](notes/v14/README.md) |
+Select a title to open its PDF on GitHub. Each V-number identifies a research layer. The guides explain how the editions relate to each other.
 
-Lineage reading is **V4 → V5 → V6 → V7 → V8 → V9/V9.1 → V10 → V11 → V12 → V13 → V14**. This is a conceptual route, not publication chronology or a requirement to read every paper. Revisions within V6, V7, and V9 have explicit archival relationships; larger series numbers do not make earlier layers obsolete. See [version relationships](docs/research_timeline.md#version-relationships).
+| Paper (PDF) | Research question | More |
+| --- | --- | --- |
+| [V4 · Polaris-Origin](notes/Decision-OS_V4_Polaris-Origin.pdf) | How can AI help a person see the structure of a problem? | [Grounded Decision Protocol](notes/v4-addendum/README.md) |
+| [V5 Revised · SiriusA2](notes/v5/Decision_OS_V5_Revised_SiriusA2_2026-04-28.pdf) | When should a system confirm, pause or revoke an irreversible action? | [Guide and earlier editions](notes/v5/README.md) |
+| [V6 · Canonical Commitment Architecture for Non-Destructive Integration](notes/v6/Decision-OS_V6_v2.pdf) | How can updates preserve safety conditions when they are combined? | [PIC guide](notes/v6/README.md) |
+| [V7 Final · Guardable Self-Recursive Evolution](notes/v7-final/Decision-OS_V7_Final_EN_v1.0.pdf) | Where can recursive updates fail? | [English edition and Japanese source](notes/v7-final/README.md) |
+| [V8 · Time-Tube Control for Self-Safe AGI](notes/v8/Decision_OS_V8_Time_Tube_Control_for_Self_Safe_AGI__EN２.pdf) | How do drift, dependency and reversibility change over time? | [Version history](docs/research_timeline.md#version-relationships) |
+| [V9.1 · Impact-Weighted Release](notes/v9/Decision__O_S_V9__1_1.pdf) | When can someone reuse a past judgment, and when do its conditions expire? | [V9 and V9.1](notes/v9/README.md) |
+| [V10 · Recalculating Goal-Length Without Breaking the Carrier of Aspiration](notes/v10/Decision_OS_V10_Recalculating_Goal_Length_Without_Breaking_the_Carrier_of_Aspiration_EN_v1.pdf) | How can a plan preserve the resources needed to keep going? | [日本語稿 PDF](notes/v10/Decision_OS_V10_Recalculating_Goal_Length_Without_Breaking_the_Carrier_of_Aspiration_JP_v1.pdf) · [Guide](notes/v10/README.md) |
+| [V11 · Forget for Future](notes/v11/Decision_OS_V11___Forget_for_Future.pdf) | What must survive compression so an AI can reconnect to earlier work? | [Paper and earlier note](notes/v11/README.md) |
+| [V12 · Completion Integrity](notes/v12/Decision-OS_V12_Completion_Integrity_v2.pdf) | What does the next person or AI need to restart the work? | [Guide and companion software](notes/v12/README.md) |
+| [V13 · From Human Aspiration to Working AI Loops](notes/v13/Decision-OS_V13_From_Human_Aspiration_to_Working_AI_Loops_EN.pdf) | How can one cycle of work improve the next? | [Supplement, Japanese draft and earlier notes](notes/v13/README.md) |
+| [V14 · Beyond Safe Stopping](notes/v14/Decision_OS_V14_Beyond_Safe_Stopping_FINAL.pdf) | Who owns the work left after a pause or stop? | [v1.0 Final Candidate and earlier note](notes/v14/README.md) |
+
+Read in series order for the conceptual lineage, or consult the [timeline](docs/research_timeline.md#version-relationships) for publication order and edition history.
 
 ### Addenda and Value Dynamics notes
 
-| Artifact | Contribution / status | Citation and local guide |
+| Paper (PDF) | Focus | More |
 | --- | --- | --- |
-| V4 Addendum: Grounded Decision Protocol (V5-compatible Guard) | Published preprint; grounded GO / HOLD / NO protocol | [DOI 18469000](https://doi.org/10.5281/zenodo.18469000) · [guide](notes/v4-addendum/README.md) |
-| V5 Addendum — SiriusA Adoption Gate (0.3 Disclosure) | Published preprint supplement; hold-first adoption check; “0.3 Disclosure” is in the title, not a supplied metadata version | [DOI 18252623](https://doi.org/10.5281/zenodo.18252623) · [guide](notes/v5-addendum/README.md) |
-| V6 Addendum: Evaluation Hooks for PIC — Verification Note (1p) | Published preprint supplement; proposed tests and falsifiers, not a report of passed experiments | [DOI 18240015](https://doi.org/10.5281/zenodo.18240015) · [guide](notes/v6/README.md) |
-| V7 Addendum V2: Why Aspire, Why PIC | Published preprint, `v2`; why direction and structural invariance are needed | [DOI 18896167](https://doi.org/10.5281/zenodo.18896167) · [guide](notes/v7-addendum/README.md) |
-| Time-is-an-Ally V3 — Value as a Non-Decreasing Trajectory Under External Signals | Published preprint, `v3`; accumulation and externally triggered re-evaluation, not price forecasting | [DOI 19076241](https://doi.org/10.5281/zenodo.19076241) · [note](notes/time-is-an-ally/note.md) |
-| Genesis Selection | Published preprint; accumulated value versus externally selected dominance | [DOI 19157058](https://doi.org/10.5281/zenodo.19157058) · [guide](notes/genesis-selection/README.md) |
-| Value Dynamics Part III: Settlement Conditions of Value | Published preprint, `v1.0`; conditions for endurance after accumulation and selection | [DOI 20261794](https://doi.org/10.5281/zenodo.20261794) · [guide](notes/settlement-conditions/README.md) |
+| [V4 Addendum · Grounded Decision Protocol](notes/v4-addendum/Decision_OS_V4_Addendum_Grounded_Decision_Protocol_V5_Compatible_Guard.pdf) | GO, HOLD and NO for irreversible decisions | [Guide](notes/v4-addendum/README.md) |
+| [V5 Addendum · SiriusA Adoption Gate](notes/v5-addendum/Decision-OS_V5_Addendum_SiriusA_Adoption_Gate_0p3.pdf) | Adoption checks and evidence requirements | [Guide](notes/v5-addendum/README.md) |
+| [V6 Addendum · Evaluation Hooks for PIC](notes/v6/Decision_OS_V6_Addendum_Verification_Note_1p.pdf) | Proposed tests and falsifiers | [Guide](notes/v6/README.md) |
+| [V7 Addendum V2 · Why Aspire, Why PIC](notes/v7-addendum/Decision_OS_V7_Addendum_V2__Why_Aspire_Why_PIC.pdf) | Direction and structural invariance | [Guide](notes/v7-addendum/README.md) |
+| [Time-is-an-Ally V3](notes/time-is-an-ally/Decision_OS_Note_Time_is_an_Ally_V3.pdf) | Accumulation and re-evaluation | [Note](notes/time-is-an-ally/note.md) |
+| [Genesis Selection](notes/genesis-selection/Decision_OS_Note__Genesis_Selection.pdf) | How accumulated value meets external selection | [Guide](notes/genesis-selection/README.md) |
+| [Settlement Conditions of Value](notes/settlement-conditions/Decision_OS_Series___Value_Dynamics_Part_III__Settlement_Conditions_of_Value.pdf) | What can endure after selection | [Guide](notes/settlement-conditions/README.md) |
 
 ## Public implementations and evidence
 
@@ -93,15 +95,17 @@ For human or AI evaluation, follow **claims → assumptions → dependencies →
 
 ## Citation and historical anchors
 
-Cite the **specific paper's version DOI** from the index. A concept DOI groups versions of one work; it is not a DOI for the whole Decision-OS series. [CITATION.cff](CITATION.cff) provides structured references. Its gateway release date is historical repository metadata, not the date of every paper. For software claims, cite the implementation repository and the inspected commit or release as well.
+Cite the edition you used. For a repository manuscript, give its title, version or cover date, and a permanent GitHub link to the file at the relevant commit. [CITATION.cff](CITATION.cff) includes references for the V13 English paper and V14 candidate. Cite software by its own repository and version.
+
+The [historical DOI table](docs/research_timeline.md#publication-sequence) preserves deposit identifiers even when a Zenodo page is unavailable. The V13 and V14 research-note DOIs refer to those earlier notes only. A concept DOI groups versions of one work.
 
 Older “SSOT” (single source of truth) labels below are **historical fixation anchors only**, not authority over today's entire series:
 
-- V5-era ProjectFiles `v2025-11-03`: [DOI 17511725](https://doi.org/10.5281/zenodo.17511725); original abbreviated `SHA256=0941d922...` retained as recorded, not a complete verifiable hash.
-- Genesis [DOI 17480645](https://doi.org/10.5281/zenodo.17480645), *SiriusA: Choose the Operating Point*: earlier README associated commit `840c85de344f5dd197dc5122ad9f4ba452f2970d` with that PDF. Byte identity was not reverified here.
-- V8 `v2` [DOI 18137204](https://doi.org/10.5281/zenodo.18137204): earlier README recorded `a771021949fabf4b0ea23141863bab5f1a266e8c`. This does not identify V8 `v3` or later papers.
+- V5-era ProjectFiles `v2025-11-03`: DOI `10.5281/zenodo.17511725`; original abbreviated `SHA256=0941d922...` retained as recorded, not a complete verifiable hash.
+- Genesis DOI `10.5281/zenodo.17480645`, *SiriusA: Choose the Operating Point*: earlier README associated commit `840c85de344f5dd197dc5122ad9f4ba452f2970d` with that PDF. Byte identity was not reverified here.
+- V8 `v2` DOI `10.5281/zenodo.18137204`: earlier README recorded `a771021949fabf4b0ea23141863bab5f1a266e8c`. This does not identify V8 `v3` or later papers.
 - [Evidence of 2025-11-04](evidence/2025-11-04/README.txt), [manifest](evidence/manifest.json), and commit [`991d81e2a7`](https://github.com/shin4141/decision-os-paper/commit/991d81e2a7531ae6ab565ce2ced77ed2605fda6f) remain dated evidence records, not a current validation certificate.
 
-The [research timeline](docs/research_timeline.md) preserves the publication sequence and edition relationships. [This gateway update record](docs/gateway_update_2026-09-13.md) records sources, validation limits, and rollback. Original papers, PDFs, evidence, hashes, releases, and tags are preserved.
+The [research timeline](docs/research_timeline.md) preserves the publication sequence and edition relationships. [The September 2026 gateway audit](docs/gateway_update_2026-09-13.md) records sources, validation limits, and rollback. Original papers, PDFs, evidence, hashes, releases, and tags are preserved.
 
 Author: **Shinichi Nagata**, Independent Researcher, Kanagawa, Japan. See [Author's Note](AUTHORS_NOTE.md), [license](LICENSE), and [optional tools](notes/tools.md). Contact: **siriusa.paper@gmail.com** · [DecisionOS on X](https://x.com/DecisionOS).
