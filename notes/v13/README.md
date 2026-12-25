@@ -1,19 +1,19 @@
-# Decision-OS V13 Research Notes
+# Decision-OS V13 — From Human Aspiration to Working AI Loops
 
 ## Current paper and supplement
 
-- **日本語PDF:** [Decision-OS V13 — 人間のAspireから、仕事が続くAIループへ](Decision-OS_V13_From_Human_Aspiration_to_Working_AI_Loops_JP.pdf)
-- **English PDF:** [Decision-OS V13 — From Human Aspiration to Working AI Loops](Decision-OS_V13_From_Human_Aspiration_to_Working_AI_Loops_EN.pdf)
-- **Supplement:** [Decision-OS_V13_Supplement.zip](Decision-OS_V13_Supplement.zip) — 付録A：公開PR一覧・集計データ・再計算スクリプト
+- [English paper (PDF)](Decision-OS_V13_From_Human_Aspiration_to_Working_AI_Loops_EN.pdf) · September 17, 2026 · *Design and Field Evidence from LoopKit and Its Derivatives*
+- [Supplement (ZIP)](Decision-OS_V13_Supplement.zip) · Public pull requests, data and recalculation scripts
+- [日本語内容稿22（PDF）](Decision-OS_V13_From_Human_Aspiration_to_Working_AI_Loops_JP.pdf) · 人間のAspireから、仕事が続くループへ（表紙に「未公開」と記載）
 
 V13 studies **Compound Loop Governance**: whether another AI-assisted iteration should run, wait, be capped, or stop, so that repetition improves the conditions for future work without damaging its Carrier (the people, resources, and recovery capacity needed to continue).
 
 ## Previous research-note versions
 
-- **v0.2（旧版）:** [Post-Optimization Survival Architecture — Compound Loop Governance for AI Operations](https://doi.org/10.5281/zenodo.20634743), working paper, 2026-06-11; [local PDF](Decision-OS_V13_Research_Note_v0.2.pdf).
-- **v0.1（旧版）:** [Compound Loop — Selecting the Variable That Makes the Next Iteration 1.01](https://doi.org/10.5281/zenodo.20604577), working paper, 2026-06-09; [local PDF](Decision-OS_V13_Research_Note_v0.1.pdf).
+- [v0.2 · Post-Optimization Survival Architecture (PDF)](Decision-OS_V13_Research_Note_v0.2.pdf) · June 11, 2026 · DOI `10.5281/zenodo.20634743`
+- [v0.1 · Compound Loop (PDF)](Decision-OS_V13_Research_Note_v0.1.pdf) · June 9, 2026 · DOI `10.5281/zenodo.20604577`
 
-V0.2 remains a **Research Note / Canon Freeze / Prototype-Bound Draft**, even though it is publicly deposited. Its `IsNewVersionOf` relation points to v0.1; both belong to concept DOI `10.5281/zenodo.20604576`. A final v1.0 paper was not verified. The original “v1.0 after prototype feedback” direction is a plan, not a publication claim.
+These DOIs identify the earlier working papers. The v0.2 record declares `IsNewVersionOf` v0.1 under concept DOI `10.5281/zenodo.20604576`. For the September paper, cite the English edition and its [repository reference](../../CITATION.cff).
 
 ## Public implementation and results
 
@@ -33,6 +33,6 @@ V13 Loop Record: should the next cycle GO / HOLD / CAP / BLOCK?
 A bounded next action with explicit conditions
 ```
 
-V12 addresses false completion; V13 addresses unjustified or non-compounding repetition. The note's central canon is “Capability without controllability is not intelligence.” It is a research position, not evidence that all proposed mechanisms have been implemented.
+V12 addresses false completion; V13 addresses unjustified or non-compounding repetition. The earlier research note states “Capability without controllability is not intelligence.” It is a research position, not evidence that all proposed mechanisms have been implemented.
 
-Continue to [V14](../v14/README.md) for burden and ownership across handoffs, or return to the [series index](../../README.md#series-index-zenodo).
+Continue to [V14](../v14/README.md) for burden and ownership across handoffs, or return to the [series index](../../README.md#series-index).

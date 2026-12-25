@@ -1,10 +1,10 @@
 # Decision-OS V9.1 — Impact-Weighted Release
 
-This folder preserves the V9 / V9.1 manuscripts. Publication is not a claim of peer review or empirical validation of the release protocol. See the [series index](../../README.md#series-index-zenodo) and [implementation evidence](../../README.md#public-implementations-and-evidence).
+This folder preserves the V9 / V9.1 manuscripts. Publication is not a claim of peer review or empirical validation of the release protocol. See the [series index](../../README.md#series-index) and [implementation evidence](../../README.md#public-implementations-and-evidence).
 
 ## Current reading edition
 
-**Decision-OS V9.1: Impact-Weighted Release**  
+**[Decision-OS V9.1: Impact-Weighted Release (PDF)](Decision__O_S_V9__1_1.pdf)**<br>
 *From Continuous-Pass Gates to Condition-Bound Judgment Reuse*
 
 V9.1 extends V9 from an impact-weighted release protocol into a reusable judgment-state protocol.  
@@ -18,9 +18,9 @@ The main additions are:
 
 ## Published editions
 
-- **V9.1:** [DOI 19935535](https://doi.org/10.5281/zenodo.19935535), published preprint, 2026-05-01; deposited version `v9.1`. The record explicitly declares `IsNewVersionOf` the v2 record below.
-- **v2 (Jan 27, 2026):** https://doi.org/10.5281/zenodo.18390432
-- **v1 (Jan 21, 2026):** https://doi.org/10.5281/zenodo.18321009
+- **V9.1:** DOI `10.5281/zenodo.19935535`, published preprint, 2026-05-01; deposited version `v9.1`. The record explicitly declares `IsNewVersionOf` the v2 record below.
+- **v2 (Jan 27, 2026):** DOI `10.5281/zenodo.18390432`
+- **v1 (Jan 21, 2026):** DOI `10.5281/zenodo.18321009`
 
 ## Files
 

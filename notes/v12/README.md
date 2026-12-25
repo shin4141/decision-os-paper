@@ -5,7 +5,7 @@
 **ORCID:** 0009-0005-6903-1862  
 **Status:** Published preprint / conceptual and operational framework<br>
 **Publication:** 2026-05-25; deposited version `v2`<br>
-**Formal citation:** [DOI 20370655](https://doi.org/10.5281/zenodo.20370655)<br>
+**Formal citation:** DOI `10.5281/zenodo.20370655`<br>
 **Primary manuscript:** [Decision-OS V12: Completion Integrity (v2 PDF)](Decision-OS_V12_Completion_Integrity_v2.pdf)
 
 The [earlier local manuscript](Decision_OS_V12__Completion_Integrity%20.pdf) is preserved separately. V2 adds Completion Context Contamination, a fresh evaluation context requirement, and `completion_context` in the proposed record. Publication does not establish peer review or full empirical validation.

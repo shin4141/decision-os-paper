@@ -14,7 +14,7 @@ for real-world, high-stakes actions.
 4. If uncertain or unverifiable → **HOLD** and list missing evidence.
 
 ## Files
-- `Decision_OS_V4_Addendum_Grounded_Decision_Protocol_V5_Compatible_Guard.pdf` — Main PDF
+- [Grounded Decision Protocol (PDF)](Decision_OS_V4_Addendum_Grounded_Decision_Protocol_V5_Compatible_Guard.pdf)
 - `MEMORY.md` — Machine-usable memory card (EN, canonical)
 - `MEMORY_JA.md` — 機械可読メモリー（日本語版）
 
@@ -22,4 +22,4 @@ for real-world, high-stakes actions.
 This addendum is intended to be **reproducible** without disclosing private calibration
 or personal thresholds.
 
-DOI (Zenodo): 10.5281/zenodo.18469000
+Historical DOI `10.5281/zenodo.18469000`
